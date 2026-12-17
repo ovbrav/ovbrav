@@ -10,8 +10,8 @@ focus on thermal search and rescue and counter-drone sensing.
 
 | Project | What it does | Headline result (held-out) |
 |---|---|---|
-| [aerial-awareness](https://github.com/ovbrav/aerial-awareness) | Finds people in thermal drone video for search and rescue; alarms tied to places, never to people | 0.84 person AP50 with whole capture days held out; 0.45 on real rescue footage it never trained on |
-| [thermal-drone-tracker](https://github.com/ovbrav/thermal-drone-tracker) | Tracks tiny drones in thermal video and says when they're out of view | 71.0 mSA on Anti-UAV410 vs 68.2 for SiamDT; 43.1 zero-shot on CST vs 35.9 for trackers trained on it |
+| [aerial-awareness](https://github.com/ovbrav/aerial-awareness) | Finds people in thermal drone video for search and rescue; alarms tied to places, never to people | 0.84 person AP50 with whole capture days held out; 0.31 on real rescue footage it never trained on (0.45 with tiling) |
+| [thermal-drone-tracker](https://github.com/ovbrav/thermal-drone-tracker) | Tracks tiny drones in thermal video and says when they're out of view | 71.0 mSA on Anti-UAV410, above the best published result found (69.2); 43.1 on CST with no CST training, vs 35.9 for trackers trained on it |
 
 #### Counter-drone stack
 
