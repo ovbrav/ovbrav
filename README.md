@@ -9,9 +9,11 @@
 
 <p><sub>Real output from my tracker on an Anti-UAV410 test video it never trained on. When the drone leaves the picture it says ABSENT, then finds it again.</sub></p>
 
-I'm a community-college student working on machine learning for drones and on AI agent security. I set the goals and direct the work, AI coding agents write most of the code, and everything trains and runs on my own Mac Studio. I'm looking for internships in machine learning, AI security, and defense or drone work.
+**I'm looking for internships in machine learning, AI security, and defense or drone work.**
 
-**[Portfolio](https://ovbrav.github.io)** · **[Models and live demos on Hugging Face](https://huggingface.co/ovbrav)**
+I'm a community-college student in the Bay Area working on thermal drone vision and on keeping AI agents from being hijacked. I set the goals and direct the work, and AI coding agents write most of the code. Models train on my own Mac Studio. Every project page says how it was tested and where it fails.
+
+**[Try the drone detector in your browser](https://huggingface.co/spaces/ovbrav/drone-detector)** · **[Portfolio](https://ovbrav.github.io)** · **[Hugging Face](https://huggingface.co/ovbrav)**
 
 ## Projects
 
@@ -21,11 +23,13 @@ I'm a community-college student working on machine learning for drones and on AI
 
 Follows a drone a few pixels wide in thermal video and says when it's out of view.
 
-**71.02 mSA on the Anti-UAV410 test set**, above every published result I found that uses the standard protocol. It's one training run, and its 95% interval (68.4 to 73.4) includes the next best, 69.18.
+**Scored 71.02 out of 100 on the Anti-UAV410 benchmark. The next best published result I found under the standard protocol is 69.18.** The score is mean state accuracy from one training run, and its 95% interval (68.4 to 73.4) includes 69.18.
+
+<sub>PyTorch · RF-DETR · C++ · ONNX Runtime</sub>
 
 [Results and limits](https://ovbrav.github.io/thermal-drone-tracker.html) · [Model](https://huggingface.co/ovbrav/thermal-drone-tracker) · [C++ version](https://github.com/ovbrav/thermal-drone-tracker/tree/main/cpp)
 
-<br clear="left">
+<br clear="left"><br>
 
 <a href="https://github.com/ovbrav/aerial-awareness"><img src="assets/search-and-rescue.webp" align="left" width="300" vspace="8" alt="Thermal drone image with green boxes and confidence scores on the people it found."></a>
 
@@ -33,11 +37,13 @@ Follows a drone a few pixels wide in thermal video and says when it's out of vie
 
 Finds people in thermal drone video. Alarms are tied to places on the ground, never to people.
 
-**0.84 person AP50 with whole capture days held out.** On footage from rescue organizations' missions and exercises, which it never trained on, it drops to 0.31, or 0.45 with zoomed tiles.
+**Scored 0.84 out of 1 with whole days of footage held out of training.** The score is AP50 for people. On footage from rescue organizations' missions and exercises it drops to 0.31, or 0.45 when it zooms in on tiles.
+
+<sub>PyTorch · RF-DETR · BoT-SORT tracking</sub>
 
 [Results and limits](https://ovbrav.github.io/aerial-awareness.html) · [Model](https://huggingface.co/ovbrav/aerial-awareness)
 
-<br clear="left">
+<br clear="left"><br>
 
 <a href="https://ovbrav.github.io/agent-injection-guard.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/guard-dark.png"><img src="assets/guard-light.png" align="left" width="300" vspace="8" alt="Diagram: an AI agent's tool use passes through a tool allowlist, an output screener and a taint check."></picture></a>
 
@@ -45,15 +51,17 @@ Finds people in thermal drone video. Alarms are tied to places on the ground, ne
 
 Three layers that keep hidden instructions in emails and web pages from hijacking an AI agent. It runs on local models only.
 
-**Paper in preparation.** Tested on AgentDojo and against attacks written to beat it. Results and code come after submission.
+**Paper in preparation.** Tested on the AgentDojo benchmark and against attacks written to beat it. Results and code come after submission.
+
+<sub>Python · LM Studio · open-weight local models</sub>
 
 [How it works](https://ovbrav.github.io/agent-injection-guard.html)
 
-<br clear="left">
+<br clear="left"><br>
 
-## Also here
+## More projects
 
-- **[Drone detector](https://github.com/ovbrav/drone-detector)** for ordinary cameras, with a [demo you can try in the browser](https://huggingface.co/spaces/ovbrav/drone-detector)
+- **[Drone detector](https://github.com/ovbrav/drone-detector)** for ordinary cameras: a YOLO model that runs in the browser
 - **[Tracking console](https://github.com/ovbrav/drone-tracker)** that follows several drones at once
 - **[Local LLM benchmark](https://github.com/ovbrav/local-llm-bench)** for coding, reasoning and prompt tasks on a Mac
 - **[Drone surveillance law in the US](https://github.com/ovbrav/drone-surveillance-law-brief)**, a brief for people building aerial AI
