@@ -37,7 +37,7 @@ Follows a drone a few pixels wide in thermal video and says when it's out of vie
 
 Finds people in thermal drone video. Alarms are tied to places on the ground, never to people.
 
-**0.84 out of 1 (AP50) with whole days of footage held out of training.** On footage from rescue organizations' missions and exercises it drops to 0.31, or 0.45 zoomed in.
+**0.84 out of 1 (AP50) on days of footage never trained on**, scored with sister models of the released one. On footage from rescue groups' missions and exercises, the released model gets 0.31, or 0.45 zoomed in.
 
 [Results and limits](https://ovbrav.github.io/aerial-awareness.html) · [Model](https://huggingface.co/ovbrav/aerial-awareness)
 
@@ -47,7 +47,7 @@ Finds people in thermal drone video. Alarms are tied to places on the ground, ne
 
 ### [Prompt-injection guard for AI agents](https://ovbrav.github.io/agent-injection-guard.html)
 
-Three layers that keep hidden instructions in emails and web pages from hijacking an AI agent. It runs on local models only.
+Three layers designed to keep hidden instructions in emails and web pages from hijacking an AI agent. It runs on local models only.
 
 **Paper in preparation.** Tested on the AgentDojo benchmark and against attacks written to beat it. Results come after submission.
 
