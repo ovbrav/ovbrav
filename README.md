@@ -25,7 +25,7 @@ Tools: Python, PyTorch, RF-DETR, YOLO, ONNX Runtime, C++, LM Studio
 
 Follows a drone a few pixels wide in thermal video and says when it's out of view.
 
-**71.02 out of 100 on the Anti-UAV410 benchmark.** The next best published result I found under the standard protocol is 69.18, which is inside my 95% interval (68.4 to 73.4, one training run).
+**71.02 out of 100 on the Anti-UAV410 benchmark.** One training run, 95% interval 68.4 to 73.4. That is level with the best result I found in a paper (70.86) and below ReSeT, a public code release at 73.82.
 
 [Results and limits](https://ovbrav.github.io/thermal-drone-tracker.html) · [Model](https://huggingface.co/ovbrav/thermal-drone-tracker) · [C++ version](https://github.com/ovbrav/thermal-drone-tracker/tree/main/cpp)
 
