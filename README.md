@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/banner-phone-still.webp">
     <source media="(max-width: 600px)" srcset="assets/banner-phone.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
-    <img src="assets/banner.webp" width="100%" alt="Oliver. Thermal drone tracking, search-and-rescue detection, prompt-injection defense. Beside the name, a thermal test video plays: a green box follows a tiny drone, the label changes to ABSENT when the drone leaves the picture, and the box returns when it does.">
+    <img src="assets/banner.webp" width="100%" alt="Oliver. Thermal drone tracking, search-and-rescue detection. Beside the name, a thermal test video plays: a green box follows a tiny drone, the label changes to ABSENT when the drone leaves the picture, and the box returns when it does.">
   </picture>
 </a>
 
@@ -11,7 +11,7 @@
 
 **I'm looking for internships in machine learning, AI security, and defense or drone work.**
 
-I'm a community-college student in the Bay Area working on thermal drone vision and on keeping AI agents from being hijacked. I set the goals and direct the work, and AI coding agents write most of the code. Models train on my own Mac Studio. Every project page says how it was tested and where it fails.
+I'm a community-college student in the Bay Area working on thermal drone vision. I set the goals and direct the work, and AI coding agents write most of the code. Models train on my own Mac Studio. Every project page says how it was tested and where it fails.
 
 **[Try the drone detector in your browser](https://huggingface.co/spaces/ovbrav/drone-detector)** · **[Portfolio](https://ovbrav.github.io)** · **[Hugging Face](https://huggingface.co/ovbrav)**
 
@@ -40,18 +40,6 @@ Finds people in thermal drone video. Alarms are tied to places on the ground, ne
 **0.84 out of 1 (AP50) on days of footage never trained on**, scored with sister models of the released one. On footage from rescue groups' missions and exercises, the released model gets 0.31, or 0.45 zoomed in.
 
 [Results and limits](https://ovbrav.github.io/aerial-awareness.html) · [Model](https://huggingface.co/ovbrav/aerial-awareness)
-
-<br clear="left"><br>
-
-<a href="https://ovbrav.github.io/agent-injection-guard.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/guard-dark.png"><img src="assets/guard-light.png" align="left" width="300" alt="Diagram: an AI agent's tool use passes through a tool allowlist, an output screener and a taint check."></picture></a>
-
-### [Prompt-injection guard for AI agents](https://ovbrav.github.io/agent-injection-guard.html)
-
-Three layers designed to keep hidden instructions in emails and web pages from hijacking an AI agent. It runs on local models only.
-
-**Paper in preparation.** Tested on the AgentDojo benchmark and against attacks written to beat it. Results come after submission.
-
-[How it works](https://ovbrav.github.io/agent-injection-guard.html)
 
 <br clear="left"><br>
 
